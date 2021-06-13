@@ -126,6 +126,11 @@ Berikut adalah caranya membuat module di angular:
 
 ## 7. Pengaturan Router/Navigasi: 
 
+* Pertama-tama, yang harus kita lakukan adalah menambahkan fungsi :` <router-outlet> </router-outlet>` 
+
+  ![12  app componen html](https://user-images.githubusercontent.com/82657336/121803951-0f4b6400-cc6e-11eb-8450-23d6b26928cb.PNG)
+  Tujuannya adalah agar semua peroutingan yang kita buat mampu terpanggil semuanya.
+
 * Tahap berikutnya adalah mengatur routing untuk semua halaman. Caranya adalah dengan melakukan pengaturan beberapa kode program di dalam _**" app-routing.module.ts"**_ .Setiap aplikasi dijalankan maka sebenarnya secara default akan mengarah ke halaman cover. Hal ini dikarenakan saya mengatur komponen halaman cover sebagai container/halaman utama aplikasi.Sehingga dalam file tersebut harus dimasukkan yang digunakan sebagai sarana untuk menampilkan halaman-halaman lain. Oleh sebab itu, saya memasukkan fungsi berikut di dalam _**" app-routing.module.ts"**_  : 
 
   `{`
@@ -134,7 +139,30 @@ Berikut adalah caranya membuat module di angular:
     `redirectTo:'/cover'`
   `}`
 
+  Halaman akan diarahkan ke path cover jika tidak ada path yang terdeteksi. Sementara itu, path cover ini akan mengarah ke komponen CoverComponent. Sehingga secara default halaman yang terbuka adalah halaman cover. Karena router ini dimasukkan dalam module AppModule maka itu artinya halaman cover.component.html akan ditampilkan didalam app.component.ts. 
+
   Berikut adalah gambar hasil percobaan saya lakukan: 
   ![11  app routing module ts](https://user-images.githubusercontent.com/82657336/121802715-05266700-cc68-11eb-9407-81dd3fe637e7.PNG)
 
-* Selanjutnya adalah, menambahkan 
+
+***
+
+## 8. Pembuatan bagian halaman cover sebagai halaman utama: 
+* Pertama-tama, buka bagian _**" cover.component.html "**_ , kemudian tambahkan kode program seperti berikut ini :  
+
+  ![13 bener coverr](https://user-images.githubusercontent.com/82657336/121804137-19ba2d80-cc6f-11eb-9753-403b44ba87f6.PNG)
+
+
+***
+## 9. Melihat Output:   
+* Untuk melihat hasil/output dari kode program cover yang kita buat, jalankanlah aplikasi angular yang kita buat dengan cara mengetikkan kode berikut : 
+
+  `ng s --open atau bisa juga ng serve `
+
+  Maka nanti, program akan menjalankan server : `http://localhost:4200/cover` . Maka  akan muncul tampilan hasil outputnya . Berikut adalah gambar hasil output dari kodingan yang saya buat : 
+
+  ![OUTPUT PEKAN 2](https://user-images.githubusercontent.com/82657336/121804401-72d69100-cc70-11eb-8113-4327e08699e9.PNG)
+
+
+
+
