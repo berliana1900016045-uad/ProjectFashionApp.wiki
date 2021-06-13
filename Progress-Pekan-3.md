@@ -14,3 +14,9 @@ Maka, pada laporan progress pekan 3 ini saya akan menjelaskan mengenai bagaimana
 Pertama-tama kita harus membuat routing terlebih dahulu, agar nantinya tombol _**" button LOGIN "**_  pada bagian halaman cover dapat mengarah ke halaman login .  Berikut adalah gambar hasil percobaan saya lakukan: 
 
 ![11  app routing module ts](https://user-images.githubusercontent.com/82657336/121805870-4f631480-cc77-11eb-9333-eea85da32923.PNG)
+
+Setelah menambahkan peroutingan untuk bagian login, maka langkan selajutnya adalah membuat design ui untuk halaman login.
+
+
+* ### <ins>Design UI Halaman Login</ins>
+Untuk membuat design ui pada halaman login, tambahkanlah kode program seperti yang saya lakukan pada gambar berikut ini : 
