@@ -124,7 +124,7 @@ Berikut adalah caranya membuat module di angular:
 
 ***
 
-## 7. Pengaturan Router: 
+## 7. Pengaturan Router/Navigasi: 
 
 * Tahap berikutnya adalah mengatur routing untuk semua halaman. Caranya adalah dengan melakukan pengaturan beberapa kode program di dalam _**" app-routing.module.ts"**_ .Setiap aplikasi dijalankan maka sebenarnya secara default akan mengarah ke halaman cover. Hal ini dikarenakan saya mengatur komponen halaman cover sebagai container/halaman utama aplikasi.Sehingga dalam file tersebut harus dimasukkan yang digunakan sebagai sarana untuk menampilkan halaman-halaman lain. Oleh sebab itu, saya memasukkan fungsi berikut di dalam _**" app-routing.module.ts"**_  : 
 
@@ -136,3 +136,5 @@ Berikut adalah caranya membuat module di angular:
 
   Berikut adalah gambar hasil percobaan saya lakukan: 
   ![11  app routing module ts](https://user-images.githubusercontent.com/82657336/121802715-05266700-cc68-11eb-9407-81dd3fe637e7.PNG)
+
+* Selanjutnya adalah, menambahkan 
