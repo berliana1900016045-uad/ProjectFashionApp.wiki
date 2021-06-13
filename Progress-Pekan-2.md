@@ -72,7 +72,7 @@ _**Dan berikut adalah hasil percobaannya :**_
 
   ![4](https://user-images.githubusercontent.com/82657336/121799204-f2566700-cc54-11eb-8257-e4b68abf51d5.PNG)
 
-* Lalu, agar template material angular dapat terpanggil ketika melakukan pengkodingan, maka terlebih dahulu kita harus membuat folder bernama : _**" material "**_  di dalam folder src\app. Kemudian di dalam folder _**" material "**_  ini, buatlah file _**" material.ts "**_ . Setelah itu isikanlah _**" material.ts "**_  dengan kodingan seperti gambar percobaan yang saya lakukan ini : 
+* Lalu, agar template material angular dapat terpanggil ketika melakukan pengkodingan, maka terlebih dahulu kita harus membuat folder bernama : _**" material "**_  di dalam folder src\app, tujuannya adalah agar kita tidak menyisipkan perintah import yang terlalu banyak dan berulang-ulang.., sebab kita sudah memasukkan modul-modul material desainnya. Kemudian di dalam folder _**" material "**_  ini, buatlah file khusus bernama _**" material.ts "**_ . Setelah itu isikanlah _**" material.ts "**_  dengan kodingan seperti gambar percobaan yang saya lakukan ini : 
 
   ![8 material ts](https://user-images.githubusercontent.com/82657336/121799429-3c8c1800-cc56-11eb-837a-6930be273d35.PNG)
 
@@ -87,4 +87,52 @@ _**Dan berikut adalah hasil percobaannya :**_
   - [x]  AppModule (sudah dibuat secara default)
   - [x]  saya membuat modul bernama  _**" fashionapp "**_ (FashionAppModule)
 
+Berikut adalah caranya membuat module di angular: 
+  * Untuk membuat module tersebut jalankan perintah berikut : 
+    `ng g module fashionapp`
 
+    Berikut adalah gambar hasil percobaan saya : 
+    
+    ![5 ng module](https://user-images.githubusercontent.com/82657336/121801194-4c105e80-cc60-11eb-94bd-5e5c33642582.PNG)
+
+    Setelah berhasil membuat _**" modul fashionapp (fashionapp.module) "**_ , maka langkah selanjutnya adalah membuat komponen _**" fashionapp "**_. Caranya adalah dengan mengetikkan : `ng g c fashionapp/fashionapp` . 
+
+    Sehingga, nantinya perintah diatas akan membuat komponen baru yang secara otomatis akan masuk kedalam modul _**" fashionapp "**_ . Sesuai dengan desain yang akan dibuat, maka saya membuat beberapa komponen yang terkandung didalamnya, yaitu : 
+
+      * produk details ==> dengan cara mengetikkan kode : `ng g c fashionapp/produkdetails`
+      * add produk  ==> dengan cara mengetikkan kode : `ng g c fashionapp/addproduk`
+      * dashboar produk ==> dengan cara mengetikkan kode : `ng g c fashionapp/dashboard`
+
+    Berikut adalah gambar hasil percobaan saya ketika mmebuat komponen _**" modul fashionapp (fashionapp.module) "**_ :
+
+    ![5  fashionapps](https://user-images.githubusercontent.com/82657336/121801606-5895b680-cc62-11eb-9a95-0ec10358dc3a.PNG)
+
+* Selanjutnya adalah membuat module dan komponen untuk halaman login, register, dan cover , dimana ketiga halaman tersebut akan dibungkus dalam satu folder yang bernama folder auth. 
+
+  Berikut adalah caranya : 
+     * Untuk membuat komponen halaman login, register, dan cover dalam auth, ikuti perintah berikut:  
+        * halaman login ==> dengan cara mengetikkan kode : `ng g c auth/login`
+        * halaman register ==> dengan cara mengetikkan kode : `ng g c auth/register`
+        * halaman cover ==> dengan cara mengetikkan kode : `ng g c auth/cover`
+ 
+       Berikut adalah gambar hasil percobaan saya ketika mmebuat komponen-komponen yang saya sebutkan diatas: 
+       ![6 auth](https://user-images.githubusercontent.com/82657336/121802416-5897b580-cc66-11eb-8b81-45ac25043f16.PNG)
+
+* Kemudian bukalah _**" app.module.ts"**_ untuk melakukan pengimportan MaterialDesign dari modul _**" materialts"**_  yang sebelumnya telah kita buat. 
+  ![10 app module ts](https://user-images.githubusercontent.com/82657336/121802512-e673a080-cc66-11eb-8e13-7b1bde45a57b.PNG)
+
+
+***
+
+## 7. Pengaturan Router: 
+
+* Tahap berikutnya adalah mengatur routing untuk semua halaman. Caranya adalah dengan melakukan pengaturan beberapa kode program di dalam _**" app-routing.module.ts"**_ .Setiap aplikasi dijalankan maka sebenarnya secara default akan mengarah ke halaman cover. Hal ini dikarenakan saya mengatur komponen halaman cover sebagai container/halaman utama aplikasi.Sehingga dalam file tersebut harus dimasukkan yang digunakan sebagai sarana untuk menampilkan halaman-halaman lain. Oleh sebab itu, saya memasukkan fungsi berikut di dalam _**" app-routing.module.ts"**_  : 
+
+  `{`
+    `path: '',`
+    `pathMatch:'full',`
+    `redirectTo:'/cover'`
+  `}`
+
+  Berikut adalah gambar hasil percobaan saya lakukan: 
+  ![11  app routing module ts](https://user-images.githubusercontent.com/82657336/121802715-05266700-cc68-11eb-9407-81dd3fe637e7.PNG)
