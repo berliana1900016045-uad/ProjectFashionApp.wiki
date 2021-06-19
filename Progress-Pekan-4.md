@@ -150,4 +150,18 @@ Setlah itu, pada bagian _**" covercorausel.component.html"**_ tambahkanlah route
 
 ![41  cover corausel mengarah ke fashion app](https://user-images.githubusercontent.com/82657336/122636323-e36b2b00-d112-11eb-84d0-16861aae15d0.PNG)
 
+Maka nantinya, ketika _**" button NEXT pada bagian halaman covercorausel "**_  diclick, nanti akan memunculkan output seperti gambar berikut ini:
 
+![42  OUTPUT fashion app modul ts](https://user-images.githubusercontent.com/82657336/122636381-3218c500-d113-11eb-80d2-050b1c90376c.PNG)
+
+
+* ### <ins>Design UI/UX Halaman **_fashionapp_** </ins>
+Untuk membuat design UI pada halaman **_fashionapp_**, tambahkanlah kode program seperti yang saya lakukan pada gambar berikut ini di bagian **_fashionapp.component.html_** :
+
+![42  UI,UX fashionapp component html](https://user-images.githubusercontent.com/82657336/122636451-9045a800-d113-11eb-9c4f-1464f73802e5.PNG)
+
+![42  UI,UX fashionapp component html2](https://user-images.githubusercontent.com/82657336/122636454-920f6b80-d113-11eb-9e96-8f4579a1ab51.PNG)
+
+Selanjutnya, tambahkanlah kode program seperti yang saya lakukan pada gambar berikut ini di bagian **_fashionapp.component.scss_** :
+
+![42  UI,UX fashionapp component scss](https://user-images.githubusercontent.com/82657336/122636479-afdcd080-d113-11eb-87d3-5d9377db2a9d.PNG)
