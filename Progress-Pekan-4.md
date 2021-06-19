@@ -104,7 +104,7 @@ Maka tampilan hasil output  dari kodingan halaman **_covercorausel_**  yang saya
 
 ***
 
-## 2. Proses Pembuatan Halaman Dashboard : 
+## 2. Proses Pembuatan Halaman Fashionapp/Dashboard : 
 * ### <ins>Pembuatan komponen </ins>
 Pertama-tama sebelum kita masuk ke bagian pembuatan kode program, hal yang perlu dipersiapkan adalah komponen-komponen untuk meletakkan kode program untuk membuat bagian **_halaman dashboard_** nantinya. Pada bagian dashboard ini konsepnya saya akan membuat seperti children/memiliki anak turunannya. 
 
@@ -176,3 +176,20 @@ Tujuannya adalah agar router link yang dimasukkan pada bagian **_fashionapp.comp
 ![42  UI,UX fashionapp component ts2](https://user-images.githubusercontent.com/82657336/122636564-224db080-d114-11eb-84e8-968490d9afc1.PNG)
 
 
+* ### <ins>Melihat Output halaman **_fashionapp_**</ins>
+Untuk melihat hasil/output dari kode program halaman **_fashionapp_** yang di buat, jalankanlah aplikasi angular yang kita buat dengan cara mengetikkan kode berikut : 
+
+  `ng s --open `  atau bisa juga `ng serve`
+
+Maka nanti, program akan menjalankan server : `http://localhost:4200` . Sehingga, ketika kita mengklik _**" Button LOGIN di bagian halaman cover "**_ , ia nantinya akan langsung diarahkan atau dinavigasikan ke bagian _**" http://localhost:4200/login "**_ , kemudian ketika kita mengklik _**" Button LOGIN di bagian halaman login "**_ , ia nantinya akan langsung diarahkan atau dinavigasikan ke bagian _**" http://localhost:4200/covercorausel "**_ yang kita buat. Selanjutnya, ketika kita mengklik _**" Button NEXT di bagian halaman covercorausel "**_ , ia nantinya akan langsung diarahkan atau dinavigasikan ke bagian _**" http://localhost:4200/fashionapp "**_ 
+
+Maka tampilan hasil output  dari kodingan halaman **_fashionapp_**  yang saya buat adalah seperti ini : 
+
+![OUTPUT FASHION APP](https://user-images.githubusercontent.com/82657336/122636718-e2d39400-d114-11eb-9dda-37193ee66d57.PNG)
+
+***
+
+Pada progress pekan 4 ini, bagian dashboard/produk nya belum saya isi apa-apa, dikarenakan saya masih memahami dan mencari cara agar tampilannya bisa sesuai dengan aplikasi store/penjualan. Jadi untuk progress pekan 4 ini cukup sekian, dan untuk progress pekan 5 saya akan mencoba untuk menambahkan API pada project aplikasi yang saya buat.
+
+
+***
