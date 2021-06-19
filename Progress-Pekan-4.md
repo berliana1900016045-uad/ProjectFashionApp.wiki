@@ -11,7 +11,7 @@ Baiklah, untuk melihat apa saja yang saya lakukan untuk membuat **_halaman katal
 * ### <ins>Pembuatan komponen </ins>
 Pertama-tama sebelum kita masuk ke bagian pembuatan kode program, hal yang perlu dipersiapkan adalah komponen-komponen untuk meletakkan kode program untuk membuat bagian **_halaman katalog-produk_** nantinya. Adapun untuk membuat komponen-komponen **_halaman katalog-produk_** tersebut, kita akan memasukkannya ke dalam folder/module auth yang sebelumnya pada pekan 2 telah kita buat. Dan disini saya menamai **_halaman katalog-produk_** dengan nama : **_covercorausel_**. Sehingga, kali ini untuk membuat komponen **_halaman katalog-produk_** cukup mengetikkan perintah berikut ini di command prompt-nya: 
 
-      ` ng g c auth/covercorausel `
+` ng g c auth/covercorausel `
 
 Berikut adalah gambar hasil percobaan yang saya lakukan: 
 
@@ -34,7 +34,34 @@ Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yan
 
 ![44 2 router link corausel di login html](https://user-images.githubusercontent.com/82657336/122633661-eca0cb80-d103-11eb-9386-f032dc47f139.PNG)
 
-* ### <ins>Design UI/UX Halaman **_covercorausel_**  </ins>
-Selanjutnya, 
+* ### <ins>Peng-installan Boostrap Angular </ins>
+Untuk membuat design ui pada halaman **_covercorausel_** kita membutuhkan penggunaan boostrap angular. Maka dari itu, sebelum menambahkan kodingan pada bagian _**" covercorausel.component.html"**_ , terlebih dahulu kita harus melakukan penginstallan boostrap angular. Tujuannya adalah agar kita bisa memakai ksemua components boostrap yang tersedia untuk angular yang dapat menunjang dalam melakukan pembuatan halaman **_covercorausel_**.
+
+Untuk melakukan penginstallan, pertama-tama masuklah ke web  **_Boostrap Angular_** yaitu : 
+https://ng-bootstrap.github.io/#/home
+
+Setelah itu, mulailah pengisntallan **_Boostrap Angular_** dengan cara masuk ke folder instalasi project angular yang sebelumnya telah dibuat, lalu ketikkan perintah berikut ke dalam cmd:
+
+` ng add @ng-bootstrap/ng-bootstrap `
+
+Maka, nanti akan tampil proses penginstallan  **_Boostrap Angular_**  seperti percobaan yang saya lakukan berikut ini :
+
+![43  Install boostrap](https://user-images.githubusercontent.com/82657336/122633957-8452e980-d105-11eb-96f7-e9b33d986b43.PNG)
+
+Setelah bootstrap terinstall, kita perlu memberi tahu Angular kita agar ia bisa mengenali bootstrap yang kita install. Untuk itu kita harus menuju ke file **_ .angular.json_**  kemudian di styles array kita bisa menambahkan css bootstrap agar bisa digunakan di dalam project kita. Bootstrap yang sudah terinstall sendiri akan berada di dalam folder node_modules/bootstrap,  maka dari itu pada bagian styles **_ .angular.json_** harus menambahkan : 
+
+`"../node_modules/bootstrap/dist/css/bootstrap.min.css"` 
+
+Fungsi diatas akan memanggil style bootstrap yang sudah diminified. Seperti yang saya lakukan berikut ini : 
+
+![43 1 Install boostrap angular json](https://user-images.githubusercontent.com/82657336/122634250-4e166980-d107-11eb-9996-993a34dac745.PNG)
+
+Kemudian, jangan lupa juga untuk menambahkan bootstrap js ke dalam project kita, di bagian array scripts  **_ .angular.json_**  , dimana kita harus memasukkan fungsi :  
+
+`"../node_modules/bootstrap/dist/js/bootstrap.min.js"`
+
+Fungsi diatas akan memanggil memanggil js bootstrapnya. Seperti yang saya lakukan berikut ini : 
+
+![43 1 Install boostrap angular json ke 2](https://user-images.githubusercontent.com/82657336/122634252-4f479680-d107-11eb-9f5e-733af603dd4c.PNG)
 
  
