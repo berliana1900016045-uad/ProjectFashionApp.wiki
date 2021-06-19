@@ -48,7 +48,7 @@ Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yan
 
        ![43  Install boostrap](https://user-images.githubusercontent.com/82657336/122633957-8452e980-d105-11eb-96f7-e9b33d986b43.PNG)
 
-   *  Setelah bootstrap terinstall, kita perlu memberi tahu Angular kita agar ia bisa mengenali bootstrap yang kita install. Untuk itu kita harus menuju ke file **_ .angular.json_**  kemudian di styles array kita bisa menambahkan css bootstrap agar bisa digunakan di dalam project kita. Bootstrap yang sudah terinstall sendiri akan berada di dalam folder node_modules/bootstrap,  maka dari itu pada bagian styles **_ .angular.json_** harus menambahkan : 
+   *  Setelah bootstrap terinstall, kita perlu memberi tahu Angular kita agar ia bisa mengenali bootstrap yang kita install. Untuk itu kita harus menuju ke file  **_angular.json_**   kemudian di styles array kita bisa menambahkan css bootstrap agar bisa digunakan di dalam project kita. Bootstrap yang sudah terinstall sendiri akan berada di dalam folder node_modules/bootstrap,  maka dari itu pada bagian styles **_angular.json_** harus menambahkan : 
 
       `"../node_modules/bootstrap/dist/css/bootstrap.min.css"` 
 
@@ -56,7 +56,7 @@ Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yan
 
        ![43 1 Install boostrap angular json](https://user-images.githubusercontent.com/82657336/122634250-4e166980-d107-11eb-9996-993a34dac745.PNG)
 
-      Kemudian, jangan lupa juga untuk menambahkan bootstrap js ke dalam project kita, di bagian array scripts  **_ .angular.json_**  , dimana kita harus memasukkan fungsi :  
+      Kemudian, jangan lupa juga untuk menambahkan bootstrap js ke dalam project kita, di bagian array scripts  **_angular.json_** , dimana kita harus memasukkan fungsi :  
 
       `"../node_modules/bootstrap/dist/js/bootstrap.min.js"`
 
@@ -64,6 +64,8 @@ Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yan
 
       ![43 1 Install boostrap angular json ke 2](https://user-images.githubusercontent.com/82657336/122634252-4f479680-d107-11eb-9f5e-733af603dd4c.PNG)
 
-   * Lalu, agar template **_Boostrap Angular_** dapat terpanggil ketika melakukan pengkodingan, maka terlebih dahulu kita harus menambahkan file baru didalam folder " material " bernama " Boostrap.ts ". Dimana folder " material "tersebut terletak di folder src\app, tujuannya adalah agar kita tidak menyisipkan perintah import yang terlalu banyak dan berulang-ulang.., sebab kita sudah memasukkan modul-modul material boostrapnya. Setelah itu isikanlah **_ Boostrap.ts  _**dengan kodingan seperti gambar percobaan yang saya lakukan ini :
+   * Lalu, agar template **_Boostrap Angular_** dapat terpanggil ketika melakukan pengkodingan, maka terlebih dahulu kita harus menambahkan file baru didalam folder " material " bernama " Boostrap.ts ". Dimana folder " material "tersebut terletak di folder src\app, tujuannya adalah agar kita tidak menyisipkan perintah import yang terlalu banyak dan berulang-ulang.., sebab kita sudah memasukkan modul-modul material boostrapnya. Setelah itu isikanlah **_Boostrap.ts_** dengan kodingan seperti gambar percobaan yang saya lakukan ini :
+
+     ![44  Boostrap ts](https://user-images.githubusercontent.com/82657336/122634686-c847ed80-d109-11eb-9403-095b3e04bf74.PNG)
 
  
