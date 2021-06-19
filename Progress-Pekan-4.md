@@ -22,10 +22,11 @@ Berikut adalah gambar hasil percobaan yang saya lakukan:
 Selanjutnya, hal yang harus kita lakukan adalah melakukan pembuatan routing terlebih dahulu, agar nantinya ketika tombol _**" button LOGIN pada bagian halaman login "**_  diclick, ia mampu mengarahkannya ke bagian  halaman **_covercorausel_**.  Untuk membuat konsep routing tersebut caranya adalah dengan menambahkan kode di bagian _**" app-routing.module.ts"**_ berupa :
 
      {
-    `path: 'login',
-    `component:LoginComponent`}
+    path: 'login',
+    component:LoginComponent}
 
 Lakukanlah seperti gambar hasil percobaan yang saya lakukan:
+
 -Note : Tambahkan seperti apa yang saya blok pada gambar berikut ini 
 
 ![44 1 app routing cover corausel](https://user-images.githubusercontent.com/82657336/122633568-7bf9af00-d103-11eb-9a4a-0f8c46a99078.PNG)
@@ -121,11 +122,29 @@ Setelah berhasil membuat " modul fashionapp (fashionapp.module) " , maka langkah
     * add produk  ==> dengan cara mengetikkan kode : `ng g c fashionapp/addproduk`
     * dashboard produk ==> dengan cara mengetikkan kode : `ng g c fashionapp/dashboard`
 
-Berikut adalah gambar hasil percobaan saya ketika mmebuat komponen _**" modul fashionapp (fashionapp.module) "**_ :
+Berikut adalah gambar hasil percobaan saya ketika membuat komponen _**" modul fashionapp (fashionapp.module) "**_ :
 
 ![5  fashionapps](https://user-images.githubusercontent.com/82657336/121801606-5895b680-cc62-11eb-9a95-0ec10358dc3a.PNG)
 
 
+
+* ### <ins>Peroutingan/Navigasi </ins>
+Selanjutnya, hal yang harus kita lakukan adalah melakukan pembuatan routing terlebih dahulu, agar nantinya ketika tombol _**" button NEXT pada bagian halaman covercorausel "**_  diclick, ia mampu mengarahkannya ke bagian  halaman **_fashionapp_**.  Pembuatan konsep routing kali ini saya akan menggunakan loadchildren, tujuannya adalah agar semua anak turunan dari induk module fashionapp bisa terpanggil dan dibungkus dalam satu kesatuan. Untuk membuat routing tersebut, caranya adalah dengan menambahkan kode di bagian _**" app-routing.module.ts"**_ berupa :
+
+     {
+    path: 'fashionapp',
+    loadChildren:()=>import('./fashionapp/fashionapp.module').then(mod=>mod.FashionappModule)}
+
+Lakukanlah seperti gambar hasil percobaan yang saya lakukan:
+
+-Note : Tambahkan seperti apa yang saya blok pada gambar berikut ini 
+![40 app routing fashionapp module  ts2](https://user-images.githubusercontent.com/82657336/122635751-d8fb6200-d10f-11eb-81bd-6032f46b8648.PNG)
+
+![40 app routing fashionapp module ts](https://user-images.githubusercontent.com/82657336/122635757-dac52580-d10f-11eb-980f-ef9626b57f0b.PNG)
+
+Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yang mengarah ke halaman **_covercorausel_**, seperti apa yang saya blok pada gambar berikut ini :  
+
+![44 2 router link corausel di login html](https://user-images.githubusercontent.com/82657336/122633661-eca0cb80-d103-11eb-9386-f032dc47f139.PNG)
 
 
 
