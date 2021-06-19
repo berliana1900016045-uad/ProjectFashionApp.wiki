@@ -7,7 +7,7 @@ Baiklah, untuk melihat apa saja yang saya lakukan untuk membuat **_halaman katal
 ***
 
 # Berikut adalah langkah-langkah progress pekan 4  yang saya lakukan untuk membuat aplikasi Fashion Online Store :
-## 1. Proses Pembuatan Halaman Login : 
+## 1. Proses Pembuatan Halaman **_covercorausel_** (seperti katalog produk): 
 * ### <ins>Pembuatan Komponen </ins>
 Pertama-tama sebelum kita masuk ke bagian pembuatan kode program, hal yang perlu dipersiapkan adalah komponen-komponen untuk meletakkan kode program untuk membuat bagian **_halaman katalog-produk_** nantinya. Adapun untuk membuat komponen-komponen **_halaman katalog-produk_** tersebut, kita akan memasukkannya ke dalam folder/module auth yang sebelumnya pada pekan 2 telah kita buat. Dan disini saya menamai **_halaman katalog-produk_** dengan nama : **_covercorausel_**. Sehingga, kali ini untuk membuat komponen **_halaman covercorausel_** cukup mengetikkan perintah berikut ini di command prompt-nya: 
 
