@@ -60,10 +60,10 @@ Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yan
 
       `"../node_modules/bootstrap/dist/js/bootstrap.min.js"`
 
-     Fungsi diatas akan memanggil memanggil js bootstrapnya. Seperti yang saya lakukan berikut ini : 
+      Fungsi diatas akan memanggil memanggil js bootstrapnya. Seperti yang saya lakukan berikut ini : 
 
       ![43 1 Install boostrap angular json ke 2](https://user-images.githubusercontent.com/82657336/122634252-4f479680-d107-11eb-9f5e-733af603dd4c.PNG)
 
-   * Lalu, agar template material angular dapat terpanggil ketika melakukan pengkodingan, maka terlebih dahulu kita harus membuat folder bernama : " material " di dalam folder src\app, tujuannya adalah agar kita tidak menyisipkan perintah import yang terlalu banyak dan berulang-ulang.., sebab kita sudah memasukkan modul-modul material desainnya. Kemudian di dalam folder " material " ini, buatlah file khusus bernama " material.ts " . Setelah itu isikanlah " material.ts " dengan kodingan seperti gambar percobaan yang saya lakukan ini :
+   * Lalu, agar template **_Boostrap Angular_** dapat terpanggil ketika melakukan pengkodingan, maka terlebih dahulu kita harus menambahkan file baru didalam folder " material " bernama " Boostrap.ts ". Dimana folder " material "tersebut terletak di folder src\app, tujuannya adalah agar kita tidak menyisipkan perintah import yang terlalu banyak dan berulang-ulang.., sebab kita sudah memasukkan modul-modul material boostrapnya. Setelah itu isikanlah **_ Boostrap.ts  _**dengan kodingan seperti gambar percobaan yang saya lakukan ini :
 
  
