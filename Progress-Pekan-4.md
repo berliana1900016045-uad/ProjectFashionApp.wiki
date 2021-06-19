@@ -7,8 +7,8 @@ Baiklah, untuk melihat apa saja yang saya lakukan untuk membuat **_halaman katal
 ***
 
 # Berikut adalah langkah-langkah progress pekan 4  yang saya lakukan untuk membuat aplikasi Fashion Online Store :
-## 1. Proses pembuatan halaman login : 
-* ### <ins>Pembuatan komponen </ins>
+## 1. Proses Pembuatan Halaman Login : 
+* ### <ins>Pembuatan Komponen </ins>
 Pertama-tama sebelum kita masuk ke bagian pembuatan kode program, hal yang perlu dipersiapkan adalah komponen-komponen untuk meletakkan kode program untuk membuat bagian **_halaman katalog-produk_** nantinya. Adapun untuk membuat komponen-komponen **_halaman katalog-produk_** tersebut, kita akan memasukkannya ke dalam folder/module auth yang sebelumnya pada pekan 2 telah kita buat. Dan disini saya menamai **_halaman katalog-produk_** dengan nama : **_covercorausel_**. Sehingga, kali ini untuk membuat komponen **_halaman katalog-produk_** cukup mengetikkan perintah berikut ini di command prompt-nya: 
 
 ` ng g c auth/covercorausel `
@@ -70,17 +70,63 @@ Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yan
 
 
 * ### <ins>Design UI/UX Halaman **_covercorausel_** </ins>
-   * Pertama-tama, lakukanlah pengimportan **_BoostrapMaterial_** di " app.module.ts" dari modul **_ material.ts_** yang sebelumnya telah kita buat.
+Pertama-tama, lakukanlah pengimportan **_BoostrapMaterial_** di " app.module.ts" dari modul **_ material.ts_** yang sebelumnya telah kita buat.
 
-   ![44 2 app modul ts untuk boostrap](https://user-images.githubusercontent.com/82657336/122634867-f8dc5700-d10a-11eb-94b1-94f0ab232ba2.PNG)
+![44 2 app modul ts untuk boostrap](https://user-images.githubusercontent.com/82657336/122634867-f8dc5700-d10a-11eb-94b1-94f0ab232ba2.PNG)
 
-   * Setelah itu, untuk membuat design UI pada halaman **_covercorausel_**, tambahkanlah kode program seperti yang saya lakukan pada gambar berikut ini di bagian **_covercorausel.component.html_** :
+Setelah itu, untuk membuat design UI pada halaman **_covercorausel_**, tambahkanlah kode program seperti yang saya lakukan pada gambar berikut ini di bagian **_covercorausel.component.html_** :
 
-     ![45  covercorausel html](https://user-images.githubusercontent.com/82657336/122634958-583a6700-d10b-11eb-9d61-640d848c646d.PNG)
+![45  covercorausel html](https://user-images.githubusercontent.com/82657336/122634958-583a6700-d10b-11eb-9d61-640d848c646d.PNG)
 
-     ![45  covercorausel html2](https://user-images.githubusercontent.com/82657336/122634961-5bcdee00-d10b-11eb-8b80-9be8c914d3d7.PNG)
+![45  covercorausel html2](https://user-images.githubusercontent.com/82657336/122634961-5bcdee00-d10b-11eb-8b80-9be8c914d3d7.PNG)
 
-     ![45  covercorausel html3](https://user-images.githubusercontent.com/82657336/122634964-5ffa0b80-d10b-11eb-8a67-91232640195c.PNG)
+![45  covercorausel html3](https://user-images.githubusercontent.com/82657336/122634964-5ffa0b80-d10b-11eb-8a67-91232640195c.PNG)
 
 
- 
+* ### <ins>Melihat Output halaman **_covercorausel_**</ins>
+Untuk melihat hasil/output dari kode program halaman **_covercorausel_** yang di buat, jalankanlah aplikasi angular yang kita buat dengan cara mengetikkan kode berikut : 
+
+  `ng s --open `  atau bisa juga `ng serve`
+
+Maka nanti, program akan menjalankan server : `http://localhost:4200` . Sehingga, ketika kita mengklik _**" Button LOGIN di bagian halaman cover "**_ , ia nantinya akan langsung diarahkan atau dinavigasikan ke bagian _**" http://localhost:4200/login "**_ , kemudian ketika kita mengklik _**" Button LOGIN di bagian halaman login "**_ , ia nantinya akan langsung diarahkan atau dinavigasikan ke bagian _**" http://localhost:4200/covercorausel "**_ yang kita buat.
+
+Maka tampilan hasil output  dari kodingan halaman **_covercorausel_**  yang saya buat adalah seperti ini : 
+
+![OUTPUT CORAUSEL1](https://user-images.githubusercontent.com/82657336/122635197-c3386d80-d10c-11eb-81f9-be69b619f56d.PNG)
+
+![OUTPUT CORAUSEL2](https://user-images.githubusercontent.com/82657336/122635204-c7648b00-d10c-11eb-9c80-2900f0c6e0bc.PNG)
+
+![OUTPUT CORAUSEL3](https://user-images.githubusercontent.com/82657336/122635214-d0edf300-d10c-11eb-9ef3-cdfc2051b759.PNG)
+
+![OUTPUT CORAUSEL4](https://user-images.githubusercontent.com/82657336/122635216-d4817a00-d10c-11eb-8fc9-43a69a22fca7.PNG)
+
+
+***
+
+## 2. Proses Pembuatan Halaman Dashboard : 
+* ### <ins>Pembuatan komponen </ins>
+Pertama-tama sebelum kita masuk ke bagian pembuatan kode program, hal yang perlu dipersiapkan adalah komponen-komponen untuk meletakkan kode program untuk membuat bagian **_halaman dashboard_** nantinya. Pada bagian dashboard ini konsepnya saya akan membuat seperti children/memiliki anak turunannya. 
+
+Sehingga, pertama-tama yang harus dilakukan adalah dengan membuat sebuah modul yang akan dijadikan sebagai induknya. Disini saya akan membuat module dengan nama : **_fashionapp_** . Untuk membuat module tersebut jalankan perintah berikut :
+
+`ng g module fashionapp`
+
+Berikut adalah gambar hasil percobaan saya :
+
+![5 ng module](https://user-images.githubusercontent.com/82657336/121801194-4c105e80-cc60-11eb-94bd-5e5c33642582.PNG)
+
+Setelah berhasil membuat " modul fashionapp (fashionapp.module) " , maka langkah selanjutnya adalah membuat komponen " fashionapp ". Caranya adalah dengan mengetikkan : `ng g c fashionapp/fashionapp` . Sehingga, nantinya perintah diatas akan membuat komponen baru yang secara otomatis akan masuk kedalam modul " fashionapp " dan nantinya ia akan memperbaharui module " fashionapp "  yang sebelumnya telah dibuat . Sesuai dengan desain yang akan dibuat, maka saya membuat beberapa komponen yang terkandung didalamnya, yaitu : 
+
+    * produk details ==> dengan cara mengetikkan kode : `ng g c fashionapp/produkdetails`
+    * add produk  ==> dengan cara mengetikkan kode : `ng g c fashionapp/addproduk`
+    * dashboard produk ==> dengan cara mengetikkan kode : `ng g c fashionapp/dashboard`
+
+Berikut adalah gambar hasil percobaan saya ketika mmebuat komponen _**" modul fashionapp (fashionapp.module) "**_ :
+
+![5  fashionapps](https://user-images.githubusercontent.com/82657336/121801606-5895b680-cc62-11eb-9a95-0ec10358dc3a.PNG)
+
+
+
+
+
+
