@@ -142,9 +142,9 @@ Lakukanlah seperti gambar hasil percobaan yang saya lakukan:
 
 ![40 app routing fashionapp module ts](https://user-images.githubusercontent.com/82657336/122635757-dac52580-d10f-11eb-980f-ef9626b57f0b.PNG)
 
-Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yang mengarah ke halaman **_covercorausel_**, seperti apa yang saya blok pada gambar berikut ini :  
+Kemudian, pada bagian _**" fashionapp.module.ts"**_ tambahkanlah Routes yang berguna untuk melakukan pemanggilan terhadap seluruh anak turunan yang akan digunakan, sehingga nantinya ketika diarahkan/dinavigasikan children dari module _**" fashionapp.module**_ bisa work/terpanggil semuanya . Lakukanlah seperti apa yang saya lakukan pada gambar berikut ini :  
 
-![44 2 router link corausel di login html](https://user-images.githubusercontent.com/82657336/122633661-eca0cb80-d103-11eb-9386-f032dc47f139.PNG)
+![41  fashion app modul ts](https://user-images.githubusercontent.com/82657336/122635944-d5b4a600-d110-11eb-893f-ad93dd05d6b7.PNG)
 
 
 
