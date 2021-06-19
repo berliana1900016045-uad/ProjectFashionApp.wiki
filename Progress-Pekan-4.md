@@ -26,5 +26,15 @@ Selanjutnya, hal yang harus kita lakukan adalah melakukan pembuatan routing terl
     `component:LoginComponent`}
 
 Lakukanlah seperti gambar hasil percobaan yang saya lakukan:
-*Note : Tambahkan seperti apa yang saya blok pada gambar berikut ini
+-Note : Tambahkan seperti apa yang saya blok pada gambar berikut ini 
+
+![44 1 app routing cover corausel](https://user-images.githubusercontent.com/82657336/122633568-7bf9af00-d103-11eb-9a4a-0f8c46a99078.PNG)
+
+Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yang mengarah ke halaman **_covercorausel_**, seperti apa yang saya blok pada gambar berikut ini :  
+
+![44 2 router link corausel di login html](https://user-images.githubusercontent.com/82657336/122633661-eca0cb80-d103-11eb-9386-f032dc47f139.PNG)
+
+* ### <ins>Design UI/UX Halaman **_covercorausel_**  </ins>
+Selanjutnya, 
+
  
