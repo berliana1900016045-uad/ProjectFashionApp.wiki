@@ -165,3 +165,14 @@ Untuk membuat design UI pada halaman **_fashionapp_**, tambahkanlah kode program
 Selanjutnya, tambahkanlah kode program seperti yang saya lakukan pada gambar berikut ini di bagian **_fashionapp.component.scss_** :
 
 ![42  UI,UX fashionapp component scss](https://user-images.githubusercontent.com/82657336/122636479-afdcd080-d113-11eb-87d3-5d9377db2a9d.PNG)
+
+
+Setelah itu, tambahkanlah kode program seperti yang saya lakukan pada gambar berikut ini di bagian **_fashionapp.component.ts_** :
+
+Tujuannya adalah agar router link yang dimasukkan pada bagian **_fashionapp.component.html_** ketika diclick ia bisa mengarahkan/menavigasikan sesuai dengan router link yang dipanggil
+
+![42  UI,UX fashionapp component ts](https://user-images.githubusercontent.com/82657336/122636560-2083ed00-d114-11eb-82f7-e7245c8fcff8.PNG)
+
+![42  UI,UX fashionapp component ts2](https://user-images.githubusercontent.com/82657336/122636564-224db080-d114-11eb-84e8-968490d9afc1.PNG)
+
+
