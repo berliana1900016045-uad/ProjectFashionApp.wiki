@@ -19,4 +19,12 @@ Berikut adalah gambar hasil percobaan yang saya lakukan:
 
 
 * ### <ins>Peroutingan/Navigasi </ins>
-Pertama-tama kita harus membuat routing terlebih dahulu, agar nantinya tombol _**" button LOGIN "**_  pada bagian halaman cover dapat mengarah ke halaman login . Caranya adalah dengan menambahkan kode di bagian _**" app-routing.module.ts"**_ :
+Selanjutnya, hal yang harus kita lakukan adalah melakukan pembuatan routing terlebih dahulu, agar nantinya ketika tombol _**" button LOGIN pada bagian halaman login "**_  diclick, ia mampu mengarahkannya ke bagian  halaman **_covercorausel_**.  Untuk membuat konsep routing tersebut caranya adalah dengan menambahkan kode di bagian _**" app-routing.module.ts"**_ berupa :
+
+     {
+    `path: 'login',
+    `component:LoginComponent`}
+
+Lakukanlah seperti gambar hasil percobaan yang saya lakukan:
+*Note : Tambahkan seperti apa yang saya blok pada gambar berikut ini
+ 
