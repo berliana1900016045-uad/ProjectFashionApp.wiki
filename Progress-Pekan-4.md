@@ -68,4 +68,19 @@ Kemudian, pada bagian _**" login.component.html"**_ tambahkanlah router link yan
 
      ![44  Boostrap ts](https://user-images.githubusercontent.com/82657336/122634686-c847ed80-d109-11eb-9403-095b3e04bf74.PNG)
 
+
+* ### <ins>Design UI/UX Halaman **_covercorausel_** </ins>
+   * Pertama-tama, lakukanlah pengimportan **_BoostrapMaterial_** di " app.module.ts" dari modul **_ material.ts_** yang sebelumnya telah kita buat.
+
+   ![44 2 app modul ts untuk boostrap](https://user-images.githubusercontent.com/82657336/122634867-f8dc5700-d10a-11eb-94b1-94f0ab232ba2.PNG)
+
+   * Setelah itu, untuk membuat design UI pada halaman **_covercorausel_**, tambahkanlah kode program seperti yang saya lakukan pada gambar berikut ini di bagian **_covercorausel.component.html_** :
+
+     ![45  covercorausel html](https://user-images.githubusercontent.com/82657336/122634958-583a6700-d10b-11eb-9d61-640d848c646d.PNG)
+
+     ![45  covercorausel html2](https://user-images.githubusercontent.com/82657336/122634961-5bcdee00-d10b-11eb-8b80-9be8c914d3d7.PNG)
+
+     ![45  covercorausel html3](https://user-images.githubusercontent.com/82657336/122634964-5ffa0b80-d10b-11eb-8a67-91232640195c.PNG)
+
+
  
