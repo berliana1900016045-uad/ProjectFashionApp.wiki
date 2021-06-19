@@ -146,6 +146,8 @@ Kemudian, pada bagian _**" fashionapp.module.ts"**_ tambahkanlah Routes yang ber
 
 ![41  fashion app modul ts](https://user-images.githubusercontent.com/82657336/122635944-d5b4a600-d110-11eb-893f-ad93dd05d6b7.PNG)
 
+Setlah itu, pada bagian _**" covercorausel.component.html"**_ tambahkanlah router link yang mengarah ke halaman **_fashionapp_**, seperti apa yang saya blok pada gambar berikut ini :  
 
+![41  cover corausel mengarah ke fashion app](https://user-images.githubusercontent.com/82657336/122636323-e36b2b00-d112-11eb-84d0-16861aae15d0.PNG)
 
 
