@@ -132,6 +132,10 @@ API (Application Programming Interface) ini digunakan untuk media komunikasi ant
 
 * Sebelum melakukan pembuatan API menggunakan Codeigniter 4 , pastikan pada PC/Komputer anda telah memiliki Apache web service, salah satunya yaitu bisa dengan menggunakan _**aplikasi XAMPP**_ , dimana aplikasi ini nantinya akan membantu dalam melakukan pembuatan web service . Jika aplikasi tersebut belum terpasang pada perangkat Anda, maka Anda dapat membaca panduan pada tautan : https://www.niagahoster.co.id/blog/cara-instal-xampp/ (jika membutuhkan).
 
-* Langkah selanjutnya adalah membuat database pada aplikasi _**"MySQL"**_ database. Sebelum membuat database di aplikasi _**MySQL **_ nya, jangan lupa masuk ke control panel XAMPP, dengan tujuan untuk menyhalakan bagian module _**"APACHE"**_ dan _**"MySQL"**_. Setelah kedua module tersebut berhasil running, selanjutnya bukalah aplikasi _**"MySQL"**_ kemudian buatlah database baru , disini saya menamai database-nya sebagai fashionapps, setelah itu, buatlah tabel dengan nama _**admin**_ . Lakukan seperti langkah berikut ini : 
+* Langkah selanjutnya adalah membuat database pada aplikasi _**"MySQL"**_ database. Sebelum membuat database di aplikasi _**MySQL**_ nya, jangan lupa masuk ke control panel XAMPP, dengan tujuan untuk menyhalakan bagian module _**"APACHE"**_ dan _**"MySQL"**_. Setelah kedua module tersebut berhasil running, selanjutnya bukalah aplikasi _**"MySQL"**_ kemudian buatlah database baru , disini saya menamai database-nya sebagai fashionapps, setelah itu, buatlah tabel dengan nama _**admin**_ . Lakukan seperti langkah gambar berikut ini : 
 
-Selanjutnya, melalui browser bukalah phpMyAdmin dengan alamat _**localhost/phpmyadmin**_. Buatlah database baru dengan nama aplikasi_produk dan buatlah tabel dengan nama admin.
+  ![5  XAMPP](https://user-images.githubusercontent.com/82657336/123469370-2b131a80-d61d-11eb-9b04-773fa8f12aac.PNG)
+
+  ![5 1 Tabel   Database sql](https://user-images.githubusercontent.com/82657336/123469377-2cdcde00-d61d-11eb-8092-184406a0322e.PNG)
+
+* Selanjutnya, melalui browser bukalah phpMyAdmin dengan alamat _**localhost/phpmyadmin**_. Buatlah database baru dengan nama aplikasi_produk dan buatlah tabel dengan nama admin.
