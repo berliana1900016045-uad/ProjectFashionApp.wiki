@@ -68,7 +68,7 @@ Dialog _**isi detail produk**_  digunakan untuk menampilkan data produk secara d
 
   ![55  isi detail html2](https://user-images.githubusercontent.com/82657336/123460289-99ea7680-d611-11eb-9d95-40157ef344fb.PNG)
 
-* Tambahkan fungsi  _**isidetailProduk()**_ untuk membuka dialog  pada file _**addproduk.component.ts**_ , sehingga nantinya ketika kita mengklik menu Detail pada bagian cardnya, ia akan membuka komponen html pada bagian  _**IsidetailComponent**_ . Berikut adalah gambar kodingannya : 
+* Tambahkan fungsi  _**isidetailProduk()**_ untuk membuka dialog  pada file _**addproduk.component.ts**_ , sehingga nantinya ketika kita mengklik menu _**Detail**_ pada bagian cardnya, ia akan membuka komponen html pada bagian  _**IsidetailComponent**_ . Berikut adalah gambar kodingannya : 
 
   ![52  addproduk ts isidetailproduk](https://user-images.githubusercontent.com/82657336/123461428-509b2680-d613-11eb-9b70-39e312b24601.PNG)
 
@@ -85,6 +85,34 @@ Dialog _**isi detail produk**_  digunakan untuk menampilkan data produk secara d
  
 ***
 ###   <ins>d). Proses Pembuatan  Dialog Konfirmasi Hapus Data : </ins>
+Konfirmasi diperlukan ketika pengguna akan menghapus data. Hal ini dilakukan untuk memastikan bahwa pengguna benar-benar akan menghapus data, bukan disebabkan karena ketidaksengajaan menekan tombol hapus data. Pada kasus ini kita akan membuat konfirmasi menggunaka MatDialog. Ikuti langkah berikut ini : 
+
+* Langkah pertama yang harus dilakukan adalah membuat komponen delete produk menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular. Berikut adalah gambarnya :  
+
+  ![56  modul deleteproduk](https://user-images.githubusercontent.com/82657336/123462742-e4b9bd80-d614-11eb-997f-c2d40227c434.PNG)
+
+* Langkah selanjutnya, buatlah fungsi _**deleteProduk()**_ , dengan tujuan  untuk menampilkan dialog hapus . Caranya adalah dengan menambahkan kodingan seperti pada gambar berikut ini di bagian _**addproduk.component.ts**_ : 
+
+  ![52  addproduk ts deleteProduk](https://user-images.githubusercontent.com/82657336/123463193-6dd0f480-d615-11eb-9051-0ac9ca7a0f70.PNG)
+
+* Kemudian, tambahkan fungsi _**deleteProduk()**_ pada file  _**menu button "Delete" yang ada di addproduk.component.html**_ , tujuannya adalah untuk membuka dialog  pada file _**DeleteprodukComponent**_ , sehingga nantinya ketika kita mengklik menu _**Delete**_ pada bagian cardnya, ia akan membuka komponen html pada bagian  _**DeleteprodukComponent**_ .  Sehingga nanti aplikasi mampu memanggil tindakan hapus saat pengguna menekan tombol _**Delete**_.Berikut adalah gambar kodingannya : 
+
+  ![52  addproduk html button delete](https://user-images.githubusercontent.com/82657336/123464817-85a97800-d617-11eb-80b2-31c19af47f53.PNG)
 
 
- 
+* Selanjutnya, buatlah fungsi _**konfirmasiDelete()**_ pada file _**deleteproduk.component.ts**_ ,  dengan tujuan  untuk  memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. 
+
+  ![56  deleteproduk ts](https://user-images.githubusercontent.com/82657336/123463848-37e04000-d616-11eb-8855-7eb1d3d51940.PNG)
+
+* Lalu, buatlah kode program html pada file _**deleteproduk.component.html**_ , seperti gambar berikut ini :
+
+  ![56  deleteproduk html](https://user-images.githubusercontent.com/82657336/123463908-4e869700-d616-11eb-9a94-921e412c47e2.PNG)
+
+* Bukalah browser lalu ketikkan _**http://localhost:4200/addproduk**_, kemudian klik titik tiga disebelah kanan dan klik pada bagian _**Delete**_ maka akan muncul tampilan atau alert seperti gambar berikut ini : 
+
+  ![56  output deleteproduk](https://user-images.githubusercontent.com/82657336/123465813-cf469280-d618-11eb-9324-0b8af2a7f9ff.PNG)
+
+  Kondisional if(result == 'true') berfungsi untuk mengeksekusi jika pengguna menyetujui konfirmasi penghapusan. Jika variabel result bernilai true maka hal itu berarti pengguna menyetujui penghapusan data. Buka console (Ctrl+Shift+j) pada browser untuk memastikan bahwa semua berjalan benar. Jika terdapat output : _**Menghapus data**_ _**saat tombol YA, Hapus! diklik**_ maka semuanya sudah betul. Seperti yang ditunjukkan oleh gambar berikut ini :  
+
+  ![56  output deleteproduk2](https://user-images.githubusercontent.com/82657336/123466159-349a8380-d619-11eb-8143-756001730715.PNG)
+
