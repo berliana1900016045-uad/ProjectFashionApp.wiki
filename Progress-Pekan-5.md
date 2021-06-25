@@ -119,7 +119,7 @@ Konfirmasi diperlukan ketika pengguna akan menghapus data. Hal ini dilakukan unt
 
 ***
 
-## 1. Proses Pembuatan  REST-API Menggunakan Framework Database CodeIgnitor 4: 
+## 2. Proses Pembuatan  REST-API Menggunakan Framework Database CodeIgnitor 4: 
 
 ***
 
