@@ -130,6 +130,8 @@ Angular menyediakan modul agar aplikasi dapat berkomunikasi dengan server melalu
 
 API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim.
 
+Berikut adalah langkah-langkahnya:
+
 * Sebelum melakukan pembuatan API menggunakan Codeigniter 4 , pastikan pada PC/Komputer anda telah memiliki Apache web service, salah satunya yaitu bisa dengan menggunakan _**aplikasi XAMPP**_ , dimana aplikasi ini nantinya akan membantu dalam melakukan pembuatan web service . Jika aplikasi tersebut belum terpasang pada perangkat Anda, maka Anda dapat membaca panduan pada tautan : https://www.niagahoster.co.id/blog/cara-instal-xampp/ (jika membutuhkan).
 
 * Langkah selanjutnya adalah membuat database pada aplikasi _**"MySQL"**_ database. Sebelum membuat database di aplikasi _**MySQL**_ nya, jangan lupa masuk ke control panel XAMPP, dengan tujuan untuk menyhalakan bagian module _**"APACHE"**_ dan _**"MySQL"**_. Setelah kedua module tersebut berhasil running, selanjutnya bukalah aplikasi _**"MySQL"**_ kemudian buatlah database baru , disini saya menamai database-nya sebagai fashionapps, setelah itu, buatlah tabel dengan nama _**admin**_ . Lakukan seperti langkah gambar berikut ini : 
@@ -138,4 +140,15 @@ API (Application Programming Interface) ini digunakan untuk media komunikasi ant
 
   ![5 1 Tabel   Database sql](https://user-images.githubusercontent.com/82657336/123469377-2cdcde00-d61d-11eb-8092-184406a0322e.PNG)
 
-* Selanjutnya, melalui browser bukalah phpMyAdmin dengan alamat _**localhost/phpmyadmin**_. Buatlah database baru dengan nama aplikasi_produk dan buatlah tabel dengan nama admin.
+* Selanjutnya, melalui browser bukalah phpMyAdmin dengan alamat _**localhost/phpmyadmin**_. Kemudian buatlah data sample seperti gambar berikut ini :  
+
+![5 2 localhost php myadmin](https://user-images.githubusercontent.com/82657336/123471249-b392ba80-d61f-11eb-8a91-9d7127f350a1.PNG)
+
+* Persiapan selanjutnya yang sangat diperlukan adalah si frameworknya. Framework PHP yang akan kita gunakan untuk membuat API adalah **"Framework Codeigniter 4"**_ . Hal ini dipilih untuk memangkas beberapa proses yang harus dibangun jika menggunakan PHP yang dibangun dari awal. Untuk memulai project dengan **"Framework Codeigniter 4"**_ , pertama-tama unduhlah **"Framework Codeigniter 4"**_ di link : https://codeigniter.com/download . Jika sudah di download, kemudian ekstraklah dan  ubah nama folder sesuai yang anda inginkan, disini saya mengubahnya menjadi _**API**_ . Lalu pindahkanlah folder ke bagian _**folder htdocs pada XAMPP**_ : 
+
+  ![5 3 Folder API](https://user-images.githubusercontent.com/82657336/123470645-e38d8e00-d61e-11eb-9efd-e0336ac58da7.PNG)
+
+
+  Pastikan isi folder adalah seperti berikut ini:
+
+  ![5 3 Folder API2](https://user-images.githubusercontent.com/82657336/123470650-e5efe800-d61e-11eb-8f38-a9b2459c68fb.PNG)
