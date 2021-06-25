@@ -116,3 +116,22 @@ Konfirmasi diperlukan ketika pengguna akan menghapus data. Hal ini dilakukan unt
 
   ![56  output deleteproduk2](https://user-images.githubusercontent.com/82657336/123466159-349a8380-d619-11eb-8143-756001730715.PNG)
 
+
+***
+
+## 1. Proses Pembuatan  REST-API Menggunakan Framework Database CodeIgnitor 4: 
+
+***
+
+  ###   <ins>a). Persiapan Pembuatan API </ins>
+Angular merupakan framework yang berorientasi pada perangkat klien seperti browser. Aplikasi angular dapat berjalan tanpa server, meskipun dapat juga berjalan pada server. Namun jika aplikasi yang kita buat memerlukan kemampuan untuk penyimpanan data secara online maka data-data tersebut harus tersedia pada server.
+
+Angular menyediakan modul agar aplikasi dapat berkomunikasi dengan server melalui HTTP. Kali ini kita akan membuat koneksi sederhana antara aplikasi Angular dengan server yang akan kita buat menggunakan PHP.
+
+API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim.
+
+* Sebelum melakukan pembuatan API menggunakan Codeigniter 4 , pastikan pada PC/Komputer anda telah memiliki Apache web service, salah satunya yaitu bisa dengan menggunakan _**aplikasi XAMPP**_ , dimana aplikasi ini nantinya akan membantu dalam melakukan pembuatan web service . Jika aplikasi tersebut belum terpasang pada perangkat Anda, maka Anda dapat membaca panduan pada tautan : https://www.niagahoster.co.id/blog/cara-instal-xampp/ (jika membutuhkan).
+
+* Langkah selanjutnya adalah membuat database pada aplikasi _**"MySQL"**_ database. Sebelum membuat database di aplikasi _**MySQL **_ nya, jangan lupa masuk ke control panel XAMPP, dengan tujuan untuk menyhalakan bagian module _**"APACHE"**_ dan _**"MySQL"**_. Setelah kedua module tersebut berhasil running, selanjutnya bukalah aplikasi _**"MySQL"**_ kemudian buatlah database baru , disini saya menamai database-nya sebagai fashionapps, setelah itu, buatlah tabel dengan nama _**admin**_ . Lakukan seperti langkah berikut ini : 
+
+Selanjutnya, melalui browser bukalah phpMyAdmin dengan alamat _**localhost/phpmyadmin**_. Buatlah database baru dengan nama aplikasi_produk dan buatlah tabel dengan nama admin.
