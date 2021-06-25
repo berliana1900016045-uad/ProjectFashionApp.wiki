@@ -142,7 +142,7 @@ Berikut adalah langkah-langkahnya:
 
 * Selanjutnya, melalui browser bukalah phpMyAdmin dengan alamat _**localhost/phpmyadmin**_. Kemudian buatlah data sample seperti gambar berikut ini :  
 
-![5 2 localhost php myadmin](https://user-images.githubusercontent.com/82657336/123471249-b392ba80-d61f-11eb-8a91-9d7127f350a1.PNG)
+  ![5 2 localhost php myadmin](https://user-images.githubusercontent.com/82657336/123471249-b392ba80-d61f-11eb-8a91-9d7127f350a1.PNG)
 
 * Persiapan selanjutnya yang sangat diperlukan adalah si frameworknya. Framework PHP yang akan kita gunakan untuk membuat API adalah **"Framework Codeigniter 4"**_ . Hal ini dipilih untuk memangkas beberapa proses yang harus dibangun jika menggunakan PHP yang dibangun dari awal. Untuk memulai project dengan **"Framework Codeigniter 4"**_ , pertama-tama unduhlah **"Framework Codeigniter 4"**_ di link : https://codeigniter.com/download . Jika sudah di download, kemudian ekstraklah dan  ubah nama folder sesuai yang anda inginkan, disini saya mengubahnya menjadi _**API**_ . Lalu pindahkanlah folder ke bagian _**folder htdocs pada XAMPP**_ : 
 
