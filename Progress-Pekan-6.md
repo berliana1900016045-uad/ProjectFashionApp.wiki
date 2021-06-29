@@ -131,8 +131,9 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
 
   Apabila muncul tampilan seperti gambar diatas dengan status berhasil maka fungsi **GET** berhasil digunakan. Pada gambar diatas dapat dilihat bahwa EndPoint untuk **GET Semua Data Produk** berjalan dengan baik .
 
-  * ### Get Single Product (GET)
-  Kedua , kita akan menampilkan data dari database sesuai id yang dipilih dengan menggunakan _**methode GET **_.  Karena di langkah sebelumnya isi table databasenya hanya satu data, maka kita bisa menambahkannya 1-2 data baru lagi guna untuk mengetes koneksi. Ketikan URL berikut pada kolom URL Postman : 
+* ### Get Single Product (GET)
+  Kedua , kita akan menampilkan data dari database sesuai id yang dipilih dengan menggunakan _**methode GET**_ .  Karena di langkah sebelumnya isi table databasenya hanya satu data, maka kita bisa menambahkannya 1-2 data baru lagi guna untuk mengetes koneksi. Ketikan URL berikut pada kolom URL Postman : 
+
   https://localhost:8080/produk/3
   Lalu , pilih _**method POST**_ , _**klik tombol Send**_ . Maka nanti akan terlihat hasilnya seperti gambar dibawah ini :
 
@@ -143,7 +144,7 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
   **Perhatian:** Harap ketika melakukan pemasukkan id mohon disesuaikan dengan data yang Anda miliki!
 
 
-  * ### Create New Product (POST)
+* ### Create New Product (POST)
   Ketiga, kita akan membuat postingan baru ke dalam database dengan  cara menggunakan _**methode POST**_ . Ketikan URL berikut pada kolom URL Postman : 
 
   https://localhost:8080/produk 
@@ -164,7 +165,7 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
    Dapat dilihat, bahwa dari gambar diatas telah terjadi penambahan data , dimana penambahan data tersebut berada pada baris ke empat.
 
 
-  * ### Update Product (PUT)
+* ### Update Product (PUT)
   Keempat, kita akan menampilkan data setelah di update dengan _**methode PUT**_ . Sebelum melakukan _**methode PUT**_  , saya akan memperlihatkan terlebih dahulu, bagian mana yang akan dialkukan peng-updatean/pembaharuan. Bagian yang saya stabilo warna kuning pada gambar dibawah ini adalah bagian yang akan saya lakukan _**methode PUT**_  untuk diedit : 
 
   ![6 2 bahan untuk update](https://user-images.githubusercontent.com/82657336/123785980-5dfe2c80-d903-11eb-82ee-b07f8d58fdd5.PNG)
@@ -177,11 +178,11 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
 
   ![6 2 postman put atau update](https://user-images.githubusercontent.com/82657336/123786405-d7961a80-d903-11eb-9ac3-4c7198fc9177.PNG)
 
-  Apabila muncul tampilan  _**status/response berupa 200 dan message: Data Update**_ maka fungsi **PUT** berhasil digunakan dan data berhasil tersimpan di database. Seperti gambar response yang ada dibawah ini : 
+  Apabila muncul tampilan  _**status/response berupa 200 dan message: Data Update**_ maka fungsi **PUT** berhasil digunakan dan data berhasil terupdate di database sesuai dengan id product yang di update. Seperti gambar response yang ada dibawah ini : 
 
   ![6 2 postman put atau update response](https://user-images.githubusercontent.com/82657336/123786605-16c46b80-d904-11eb-97ea-5f4c96fb06e6.PNG)
 
-   Kemudian, untuk mengeceknya, apakah proses penambahan data tersebut benar-benar tersimpan didatabase ataukah tidak, kita bisa mengeceknya dengan cara:
+   Kemudian, untuk mengeceknya, apakah proses update data tersebut benar-benar tersimpan didatabase ataukah tidak, kita bisa mengeceknya dengan cara:
 
     * **Melakukan  _methode GET_**
 
@@ -191,6 +192,6 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
 
       ![6 2 bahan setelah diupdate database](https://user-images.githubusercontent.com/82657336/123786704-3196e000-d904-11eb-9f99-28d04feb7f51.PNG)
 
-  * ### Update Product (PUT)
+* ### Delete Product (DELETE)
 
 
