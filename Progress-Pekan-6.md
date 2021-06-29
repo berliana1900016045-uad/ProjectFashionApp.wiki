@@ -78,7 +78,27 @@ Berikut adalah langkah-langkahnya:
     ![5 6 fashionapps model php](https://user-images.githubusercontent.com/82657336/123772555-20df6d80-d8f6-11eb-825e-5aa59caee861.PNG)
 
   * ### Melakukan Pembuatan File Controller
-Selanjutnya, buatlah sebuah file controller bernama _**“produk.php” **_pada folder _**“app/Controllers” **_. Pada restful api ini nantinya akan dibuat fungsi **get/produk, get/produk/{id}, post/produk, put/produk/{id}, dan delete/produk/{id}** . Berikut adalah gambar kode program untuk file controller  _**“produk.php” **_: 
-  * ### Melakukan Pembuatan File Controller
+    Selanjutnya, buatlah sebuah file controller bernama _**produk.php**_ pada folder _**app/Controllers**_. Pada restful api ini nantinya akan dibuat fungsi **get/produk, get/produk/{id}, post/produk, put/produk/{id}, dan delete/produk/{id}** . Berikut adalah gambar kode program untuk file controller  _**"produk.php"**_: 
+
+    ![5 7 produk php](https://user-images.githubusercontent.com/82657336/123773762-15d90d00-d8f7-11eb-98c4-dc6057370ce5.PNG)
+
+    ![5 7 produk php2](https://user-images.githubusercontent.com/82657336/123773780-183b6700-d8f7-11eb-88af-bf2a8cfeeeb5.PNG)
+
+    ![5 7 produk php3](https://user-images.githubusercontent.com/82657336/123773791-196c9400-d8f7-11eb-867a-5ed9245f4fd2.PNG)
+
+    ![5 7 produk php4](https://user-images.githubusercontent.com/82657336/123773800-1a9dc100-d8f7-11eb-8bf6-87758e63738d.PNG)
+
+  * ### Melakukan Konfigurasi Routes
+    Langkah terakhir dari pembuatan rest API yang tidak kalah pentingnya yaitu melakukan sedikit konfigurasi pada file Routes.php yang terdapat pada folder _**"app/Config/Routes.php"**_ . Temukan kode program berikut : 
+
+    ![5 8 routes php](https://user-images.githubusercontent.com/82657336/123774357-8718c000-d8f7-11eb-9b7b-41feb9544082.PNG)
+
+    Kemudian, ubahlah menjadi : _**$routes->resource('produk');**_  , seperti yang ditunjukkan oleh gambar berikut ini : 
+
+    ![5 8 routes php bener](https://user-images.githubusercontent.com/82657336/123774373-8c760a80-d8f7-11eb-9da4-4146a9f9b586.PNG)
+
+
+
+Buka file “Routes.php” pada folder “app/Config”, kemudian temukan kode berikut:
   * ### Melakukan Pembuatan File Controller
   * ### Melakukan Pembuatan File Controller
