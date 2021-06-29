@@ -75,6 +75,10 @@ Berikut adalah langkah-langkahnya:
   * ### Melakukan Pembuatan File Model 
     Buat sebuah file model pada folder _**"app/Models"**_ . Disini saya membuat file model dengan nama _**FashionappsModel**_ . Lalu ketikkanlah kode program berikut ini, tapi dengan syarat : **harus disesuaikan dengan nama tabel dan isi tabel yang telah dibuat sebelumnya** .  Berikut adalah gambar kode program file model _**FashionappsModel**_ : 
  
-    ![5 6 fashionapps model php](https://user-images.githubusercontent.com/82657336/123771866-9991fa00-d8f5-11eb-9917-23c9fbc79435.PNG)
+    ![5 6 fashionapps model php](https://user-images.githubusercontent.com/82657336/123772555-20df6d80-d8f6-11eb-825e-5aa59caee861.PNG)
 
+  * ### Melakukan Pembuatan File Controller
+Selanjutnya, buatlah sebuah file controller bernama _**“produk.php” **_pada folder _**“app/Controllers” **_. Pada restful api ini nantinya akan dibuat fungsi **get/produk, get/produk/{id}, post/produk, put/produk/{id}, dan delete/produk/{id}** . Berikut adalah gambar kode program untuk file controller  _**“produk.php” **_: 
+  * ### Melakukan Pembuatan File Controller
+  * ### Melakukan Pembuatan File Controller
   * ### Melakukan Pembuatan File Controller
