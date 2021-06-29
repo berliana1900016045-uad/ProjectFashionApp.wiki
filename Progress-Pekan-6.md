@@ -193,7 +193,7 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
       ![6 2 bahan setelah diupdate database](https://user-images.githubusercontent.com/82657336/123786704-3196e000-d904-11eb-9f99-28d04feb7f51.PNG)
 
 * ### Delete Product (DELETE)
-Terakhir kita akan melakukan proses penghapusan data dan memunculkan data setelah di hapus dengan menggunakan _**method DELETE**_ . Sebelum melakukan _**methode DELETE**_  , saya akan memperlihatkan terlebih dahulu, bagian mana yang akan dilakukan penghapusan/deleting. Bagian yang saya stabilo warna kuning pada gambar dibawah ini adalah bagian yang akan saya lakukan _**methode DELETE**_  untuk dihapus dari tabel yang ada dalam _**database "fashionapps" **_: 
+  Terakhir kita akan melakukan proses penghapusan data dan memunculkan data setelah di hapus dengan menggunakan _**method DELETE**_ . Sebelum melakukan _**methode DELETE**_  , saya akan memperlihatkan terlebih dahulu, bagian mana yang akan dilakukan penghapusan/deleting. Bagian yang saya stabilo warna kuning pada gambar dibawah ini adalah bagian yang akan saya lakukan _**methode DELETE**_  untuk dihapus dari tabel yang ada dalam _**database "fashionapps"**_ : 
 
   ![6 3 bahan untuk di delete](https://user-images.githubusercontent.com/82657336/123789394-4de84c00-d907-11eb-8a22-eaac1548c626.PNG)
 
@@ -203,15 +203,22 @@ Terakhir kita akan melakukan proses penghapusan data dan memunculkan data setela
 
   Kemudian _**pilih method DELETE => dan klik Send**_ . Maka akan muncul tampilan seperti berikut ini : 
 
-  
+  ![6 3 postman delete](https://user-images.githubusercontent.com/82657336/123789708-a91a3e80-d907-11eb-9840-f93fac9c6e41.PNG)
 
-  Apabila muncul tampilan  _**status/response berupa 200 dan message: Data Update**_ maka fungsi **PUT** berhasil digunakan dan data berhasil terupdate di database sesuai dengan id product yang di update. Seperti gambar response yang ada dibawah ini : 
+   Apabila muncul tampilan  _**status/response berupa 200 dan message: Data Deleted**_ maka fungsi **DELETED** berhasil digunakan dan data berhasil dihapus di database sesuai dengan id product yang di pilih. Kemudian, untuk mengeceknya, apakah proses delete data tersebut benar-benar berhasil dan terhapus didatabase ataukah tidak, kita bisa mengeceknya dengan cara: Membuka di link :  http://localhost/phpmyadmin/ . Lalu lihatlah : 
+
+  ![6 3 output delete](https://user-images.githubusercontent.com/82657336/123790914-0e226400-d909-11eb-9d0a-2ef79fe1c9a9.PNG)
+
+  Berdasarkan gambar dari database diatas , dapat dilihat bahwa kita telah berhasil melakukan fungsi _**methode DELETE**_ , hal ini dikarenakan didalam tabel tersebut sudah berkurang satu data ,dimana data yang dihapus adalah data yang ber _**id = 3**_.
 
 
+***
 
+## 2. Proses Pembuatan  CRUD Dalam Project Aplikasi Book Catalogue Fashion Online Store: 
 
+***
 
+  ###   <ins>a).Mengatur Koneksi HTTP Angular </ins>
+Angular 
 
-
-Ketikan URL berikut pada kolom URL Postman https://localhost:8080/produk/3 lalu pilih method DELETE, kemudian klik Send.
 
