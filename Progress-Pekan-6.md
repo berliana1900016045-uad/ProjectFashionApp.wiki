@@ -121,7 +121,7 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
 ### Berikut adalah langkah-langkah untuk melakukan testing rest API di aplikasi/software _**POSTMAN**_ :  
 
 * ### Get All Product (GET)
-  Pertama kita akan menampilkan seluruh isi database dengan menggunakan GET. Ketikan URL berikut pada kolom URL Postman : 
+  Pertama kita akan menampilkan seluruh isi database dengan menggunakan _**methode GET **_. Ketikan URL berikut pada kolom URL Postman : 
 
   https://localhost:8080/produk .
 
@@ -129,18 +129,43 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
   
   ![6 0 postman get](https://user-images.githubusercontent.com/82657336/123782165-3a38e780-d8ff-11eb-95a7-ac25de0d033b.PNG)
 
-  Apabila muncul tampilan seperti berikut maka status berhasil. Pada gambar diatas dapat dilihat bahwa EndPoint untuk **GET Semua Data Produk** berjalan dengan baik .
+  Apabila muncul tampilan seperti gambar diatas dengan status berhasil maka fungsi **GET** berhasil digunakan. Pada gambar diatas dapat dilihat bahwa EndPoint untuk **GET Semua Data Produk** berjalan dengan baik .
 
   * ### Get Single Product (GET)
-  Kedua , kita akan menampilkan data dari database sesuai id yang dipilih.  Karena di langkah sebelumnya isi table databasenya hanya satu data, maka kita bisa menambahkannya 1-2 data baru lagi guna untuk mengetes koneksi. Ketikan URL berikut pada kolom URL Postman : 
+  Kedua , kita akan menampilkan data dari database sesuai id yang dipilih dengan menggunakan _**methode GET **_.  Karena di langkah sebelumnya isi table databasenya hanya satu data, maka kita bisa menambahkannya 1-2 data baru lagi guna untuk mengetes koneksi. Ketikan URL berikut pada kolom URL Postman : 
   https://localhost:8080/produk/3
   Lalu , pilih _**method POST**_ , _**klik tombol Send**_ . Maka nanti akan terlihat hasilnya seperti gambar dibawah ini :
 
   ![6 0 postman get produk yg ke 2](https://user-images.githubusercontent.com/82657336/123782158-37d68d80-d8ff-11eb-9d00-233e06965dac.PNG)
 
-  Apabila muncul tampilan seperti berikut maka status berhasil. Pada gambar diatas dapat dilihat bahwa EndPoint untuk **GET Single Produk** berjalan dengan baik.
+  Apabila muncul tampilan seperti gambar diatas dengan status berhasil maka fungsi **GET** berhasil digunakan. Pada gambar diatas dapat dilihat bahwa EndPoint untuk **GET Single Produk** berjalan dengan baik.
 
   **Perhatian:** Harap ketika melakukan pemasukkan id mohon disesuaikan dengan data yang Anda miliki!
 
 
-  * ### Melakukan Pembuatan File Controller
+  * ### Create New Product (POST)
+  Ketiga, kita akan membuat postingan baru ke dalam database dengan  cara menggunakan _**methode POST**_ . Ketikan URL berikut pada kolom URL Postman : 
+
+  https://localhost:8080/produk 
+
+  Lalu, pilih method _**" POST => Body => form-urlencoded => Masukan KEY dan VALUE => dan klik Send "**_ . Maka nanti akan terlihat hasilnya seperti gambar dibawah ini :
+
+  ![6 1 postman post](https://user-images.githubusercontent.com/82657336/123784031-37d78d00-d901-11eb-8764-95789d4dab09.PNG)
+
+  ![6 1 postman post respon](https://user-images.githubusercontent.com/82657336/123784040-3a39e700-d901-11eb-9334-20a99663b3de.PNG)
+
+
+   Apabila muncul tampilan seperti gambar diatas dengan _** status/response berupa 201 dan message: Data Saved**_ maka fungsi **PUT** berhasil digunakan dan data berhasil tersimpan di database. 
+
+   Kemudian, untuk mengeceknya, apakah proses penambahan data tersebut benar-benar tersimpan didatabase ataukah tidak, kita bisa membukanya di link :  http://localhost/phpmyadmin/ . Lalu lihatlah , seperti yang ada pada gambar berikut ini : 
+
+  ![6 1 postman post output di database](https://user-images.githubusercontent.com/82657336/123784770-fa273400-d901-11eb-8486-a4a66aeceefa.PNG)
+
+   Dapat dilihat, bahwa dari gambar diatas telah terjadi penambahan data , dimana penambahan data tersebut berada pada baris ke empat.
+
+
+  * ### Update Product (PUT)
+
+  * ### Update Product (PUT)
+
+
