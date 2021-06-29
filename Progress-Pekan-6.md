@@ -98,7 +98,10 @@ Berikut adalah langkah-langkahnya:
     ![5 8 routes php bener](https://user-images.githubusercontent.com/82657336/123774373-8c760a80-d8f7-11eb-9da4-4146a9f9b586.PNG)
 
 
+***
 
-Buka file “Routes.php” pada folder “app/Config”, kemudian temukan kode berikut:
+###   <ins>c).Melakukan Testing Rest Api Yang Sudah Dibuat Menggunakan Framework CodeIgniter4  </ins>
+* Persiapan
+
   * ### Melakukan Pembuatan File Controller
   * ### Melakukan Pembuatan File Controller
