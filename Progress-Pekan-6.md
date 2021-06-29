@@ -46,9 +46,35 @@ Berikut adalah langkah-langkahnya:
 * Selanjutnya, kita akan masuk ke dalam tahap pengaturan si framework CI4 yang sebelumnya telah kita download . Caranya adalah : buka terlebih dahulu software/aplikasi source code. Disini saya menggunakan software _**"Visual Studio Code"**_ .  Lalu, ikutilah langkah-langkah berikut untuk melakukan pengaturan rest Api pada framework _**"CodeIgniter4"**_ .
 
   * ### Melakukan Konfigurasi Database 
-    Pertama-tama , aturlah terlebih dahulu koneksi untuk ke databasenya. Tujuannya adalah agar database yang sebelumnya telah kita buat melalui _**"MySQL"**_ bisa terhubung dengan framewok _**"CodeIgniter4"**_ ini. Caranya adalah buka file _**app/config/database.php**_ , kemudian pada bagian _**database sesuaikanlah dengan nama database yang kamu buat**_ , setelah itu ubahlah _**username menjadi : "root"**_ , dan ubah pula bagian _**hostname agar menjadi : "localhost"**_ . Ubahlah menjadi percobaan yang saya lakukan pada gambar berikut ini : 
+    Pertama-tama , aturlah terlebih dahulu koneksi untuk ke databasenya. Tujuannya adalah agar database yang sebelumnya telah kita buat melalui _**"MySQL"**_ bisa terhubung dengan framewok _**"CodeIgniter4"**_ ini. Caranya adalah buka file _**app/config/database.php**_ , kemudian temukan kode seperti gambar berikut ini:
+
+    ![5 4 database php](https://user-images.githubusercontent.com/82657336/123769208-3f903500-d8f3-11eb-9b04-70a15669ce69.PNG)
 
 
-  * ### Melakukan Konfigurasi Database 
-  * ### Melakukan Konfigurasi Database 
-  * ### Melakukan Konfigurasi Database 
+     Setelah itu, lakukanlah beberapa pengubahan, diantaranya yaitu: 
+      * Pada bagian _**database sesuaikanlah dengan nama database yang kamu buat**_ .
+      * Setelah itu ubahlah _**username menjadi : "root"**_ ,
+      * Dan ubah pula bagian _**hostname agar menjadi : "localhost"**_ . 
+    
+     Ubahlah seperti percobaan yang saya lakukan pada gambar berikut ini : 
+
+     ![5 4 database php2](https://user-images.githubusercontent.com/82657336/123769219-41f28f00-d8f3-11eb-83fc-b86e75226082.PNG)
+
+
+  * ### Melakukan Penanganan Ketika Terjadi Error
+    Selanjutnya, ini adalah salah satu bagian yang penting! Supaya nantinya kita memiliki interface yang baik untuk menangani error, temukanlah file env pada root project, kemudian rename (ganti nama) menjadi _**.env**_ dan open file tersebut. Kemudian temukan kode berikut ini:
+
+    ![5 5 env](https://user-images.githubusercontent.com/82657336/123770150-3ce20f80-d8f4-11eb-9617-2dd3bde34fd6.PNG)
+
+    Lalu ubahlah bagian _**" CI_ENVIRONMENT = production "**_  menjadi ; 
+    _**" CI_ENVIRONMENT = development "**_ , dan jangan lupa hapuslah tanda **#** agar perubahan bisa dibaca oleh program , sehingga nantinya kita bisa mengetahui error pada saat proses koneksi. Tujuan diubah menjadi ke mode development adalah karena mode ini akan membantu kita dalam mempermudah melacak error saat Anda membangun project. Lakukan seperti gambar berikut ini: 
+
+    ![5 5 env bnr](https://user-images.githubusercontent.com/82657336/123770566-95b1a800-d8f4-11eb-963d-8467ed02befd.PNG)
+
+
+  * ### Melakukan Pembuatan File Model 
+    Buat sebuah file model pada folder _**"app/Models"**_ . Disini saya membuat file model dengan nama _**FashionappsModel**_ . Lalu ketikkanlah kode program berikut ini, tapi dengan syarat : **harus disesuaikan dengan nama tabel dan isi tabel yang telah dibuat sebelumnya** .  Berikut adalah gambar kode program file model _**FashionappsModel**_ : 
+ 
+    ![5 6 fashionapps model php](https://user-images.githubusercontent.com/82657336/123771866-9991fa00-d8f5-11eb-9917-23c9fbc79435.PNG)
+
+  * ### Melakukan Pembuatan File Controller
