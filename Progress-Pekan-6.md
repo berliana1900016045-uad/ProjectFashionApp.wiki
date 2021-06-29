@@ -116,10 +116,31 @@ Selanjutnya kita akan melakukan testing untuk menguji coba API yang telah kita b
 
 Setelah berhasil di download, kemudian lakukanlah penginstallan aplikasi/software _**POSTMAN**_ tersebut.
 
-Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakukan uji coba/testing rest Api yang kita buat, apakah ia sudah bisa melakukann fungsi/method _**GET, POST, PUT, DELETE **_ . Berikut adalah langkah-langkahnya :  
+Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakukan uji coba/testing rest Api yang kita buat, apakah ia sudah bisa melakukann fungsi/method _**GET, POST, PUT, DELETE**_  . 
 
-* ### Melakukan Pembuatan File Controller
-  Pertama kita akan menampilkan seluruh isi database dengan menggunakan GET. Ketikan URL berikut pada kolom URL Postman https://localhost:8080/produk, pilih method GET, kemudian klik tombol Send. Apabila muncul tampilan seperti berikut maka status berhasil.
+### Berikut adalah langkah-langkah untuk melakukan testing rest API di aplikasi/software _**POSTMAN**_ :  
 
-  * ### Melakukan Pembuatan File Controller
+* ### Get All Product (GET)
+  Pertama kita akan menampilkan seluruh isi database dengan menggunakan GET. Ketikan URL berikut pada kolom URL Postman : 
+
+  https://localhost:8080/produk .
+
+  Lalu, pilih _**method GET**_ , kemudian _**klik tombol Send**_ . Maka nanti akan terlihat hasilnya seperti gambar dibawah ini :
+  
+  ![6 0 postman get](https://user-images.githubusercontent.com/82657336/123782165-3a38e780-d8ff-11eb-95a7-ac25de0d033b.PNG)
+
+  Apabila muncul tampilan seperti berikut maka status berhasil. Pada gambar diatas dapat dilihat bahwa EndPoint untuk **GET Semua Data Produk** berjalan dengan baik .
+
+  * ### Get Single Product (GET)
+  Kedua , kita akan menampilkan data dari database sesuai id yang dipilih.  Karena di langkah sebelumnya isi table databasenya hanya satu data, maka kita bisa menambahkannya 1-2 data baru lagi guna untuk mengetes koneksi. Ketikan URL berikut pada kolom URL Postman : 
+  https://localhost:8080/produk/3
+  Lalu , pilih _**method POST**_ , _**klik tombol Send**_ . Maka nanti akan terlihat hasilnya seperti gambar dibawah ini :
+
+  ![6 0 postman get produk yg ke 2](https://user-images.githubusercontent.com/82657336/123782158-37d68d80-d8ff-11eb-9d00-233e06965dac.PNG)
+
+  Apabila muncul tampilan seperti berikut maka status berhasil. Pada gambar diatas dapat dilihat bahwa EndPoint untuk **GET Single Produk** berjalan dengan baik.
+
+  **Perhatian:** Harap ketika melakukan pemasukkan id mohon disesuaikan dengan data yang Anda miliki!
+
+
   * ### Melakukan Pembuatan File Controller
