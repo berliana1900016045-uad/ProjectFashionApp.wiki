@@ -101,7 +101,25 @@ Berikut adalah langkah-langkahnya:
 ***
 
 ###   <ins>c).Melakukan Testing Rest Api Yang Sudah Dibuat Menggunakan Framework CodeIgniter4  </ins>
-* Persiapan
+Sebelum melakukan testing bukalah CMD terlebih dahulu, lalu masuk ke dalam folder :` C:\xampp\htdocs\resttapii`
+. Kemudian ketikkan perintah : `php spark serve` untuk menjalankan CI4 dan mendeteksi error pada isi kodingan di restapi. Maka nanti akan muncul tampilan seperti gambar berikut ini : 
+
+![5 8 php spark serve](https://user-images.githubusercontent.com/82657336/123779800-bf6ecd00-d8fc-11eb-9ef6-cb3f407d834a.PNG)
+
+Kemudian, lakukanlah pengecekan apakah rest API yang telah kita buat telah tersambung dengan databasenya ataukah belum. Caranya adlaah dengan mengetikkan di browser berupa : `localhost:8080/produk` . Kemudian, jika muncul tampilan seperti gambar dibawah ini , maka tandanya kita berhasil melakukan koneksi antara rest API dengan database yang kita buat. Berikut adalah gambarnya :  
+
+![5 9 ouput produk](https://user-images.githubusercontent.com/82657336/123779808-c1d12700-d8fc-11eb-9ca5-597c3d6872a8.PNG)
+
+Selanjutnya kita akan melakukan testing untuk menguji coba API yang telah kita buat. Sebenarnya ada banyak tools yang dapat digunakan untuk melakukan testing API, tapi pada laporan kali  ini, saya menggunakan aplikasi/software _**POSTMAN**_ . Jika belum memiliki aplikasinya, kita bisa mendownloadnya di link berikut ini : https://www.postman.com/downloads/ . Jika anda scroll ke bawah, terdapat banyak pilihan yang bisa didownload, tapi sesuaikan saja dengan versi PC yang digunakan :
+ 
+![5 8 postman](https://user-images.githubusercontent.com/82657336/123780995-f0033680-d8fd-11eb-84ef-d669341aa736.PNG)
+
+Setelah berhasil di download, kemudian lakukanlah penginstallan aplikasi/software _**POSTMAN**_ tersebut.
+
+Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakukan uji coba/testing rest Api yang kita buat, apakah ia sudah bisa melakukann fungsi/method _**GET, POST, PUT, DELETE **_ . Berikut adalah langkah-langkahnya :  
+
+* ### Melakukan Pembuatan File Controller
+  Pertama kita akan menampilkan seluruh isi database dengan menggunakan GET. Ketikan URL berikut pada kolom URL Postman https://localhost:8080/produk, pilih method GET, kemudian klik tombol Send. Apabila muncul tampilan seperti berikut maka status berhasil.
 
   * ### Melakukan Pembuatan File Controller
   * ### Melakukan Pembuatan File Controller
