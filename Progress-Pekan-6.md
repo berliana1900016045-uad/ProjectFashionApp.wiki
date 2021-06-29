@@ -165,6 +165,31 @@ Setelah itu, lakukanlah sesuai dengan langkah-langkah berikut ini untuk melakuka
 
 
   * ### Update Product (PUT)
+  Keempat, kita akan menampilkan data setelah di update dengan _**methode PUT**_ . Sebelum melakukan _**methode PUT**_  , saya akan memperlihatkan terlebih dahulu, bagian mana yang akan dialkukan peng-updatean/pembaharuan. Bagian yang saya stabilo warna kuning pada gambar dibawah ini adalah bagian yang akan saya lakukan _**methode PUT**_  untuk diedit : 
+
+  ![6 2 bahan untuk update](https://user-images.githubusercontent.com/82657336/123785980-5dfe2c80-d903-11eb-82ee-b07f8d58fdd5.PNG)
+
+  Lalu, barulah kita masuk ke proses testing untuk _**methode PUT**_ . Caranya adalah : Ketikan URL berikut pada kolom URL Postman : 
+  
+  https://localhost:8080/produk/3  
+
+  Kemudian _**pilih method PUT => Body => form-urlencoded => Masukan KEY dan VALUE => dan klik Send**_ . Maka akan muncul tampilan seperti berikut dengan mengupdate data yang ber _**id = 3**_ dibagian _**"dikirim_dari"**_ .
+
+  ![6 2 postman put atau update](https://user-images.githubusercontent.com/82657336/123786405-d7961a80-d903-11eb-9ac3-4c7198fc9177.PNG)
+
+  Apabila muncul tampilan  _**status/response berupa 200 dan message: Data Update**_ maka fungsi **PUT** berhasil digunakan dan data berhasil tersimpan di database. Seperti gambar response yang ada dibawah ini : 
+
+  ![6 2 postman put atau update response](https://user-images.githubusercontent.com/82657336/123786605-16c46b80-d904-11eb-97ea-5f4c96fb06e6.PNG)
+
+   Kemudian, untuk mengeceknya, apakah proses penambahan data tersebut benar-benar tersimpan didatabase ataukah tidak, kita bisa mengeceknya dengan cara:
+
+    * **Melakukan  _methode GET_**
+
+      ![6 2 bahan setelah diupdate](https://user-images.githubusercontent.com/82657336/123786785-4b382780-d904-11eb-9f2c-c57cabed386a.PNG)
+
+    * **Membuka di link :  http://localhost/phpmyadmin/ .** Lalu lihatlah , seperti yang ada pada gambar berikut ini : 
+
+      ![6 2 bahan setelah diupdate database](https://user-images.githubusercontent.com/82657336/123786704-3196e000-d904-11eb-9f99-28d04feb7f51.PNG)
 
   * ### Update Product (PUT)
 
